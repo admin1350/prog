@@ -22,6 +22,9 @@
 </details>
 
 ## Полезные команды
+<details>
+  <summary>Нажмите, чтобы раскрыть список</summary>
+
 ### Запрет на выключение вм вообще
 ```bash
 sudo systemctl mask poweroff.target halt.target
@@ -30,6 +33,10 @@ sudo systemctl mask poweroff.target halt.target
 ```bash
 sudo systemctl unmask poweroff.target halt.target
 ```
+
+</details>
+
+
 <details>
   <summary>Нажмите, чтобы раскрыть список</summary>
 
