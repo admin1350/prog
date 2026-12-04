@@ -12,6 +12,14 @@
 - [Iperf3-gui-windows-zip](https://github.com/admin1350/prog/raw/refs/heads/main/iPerf-GUI-Install.exe)
 - [KMS](https://github.com/admin1350/Microsoft-Activation-Scripts)
 ## Ссылки на Мои репы
+<details>
+  <summary>Репы</summary>
+
+  - [Test](https://p.admin1350.ru)
+  - Пункт второй
+  - Пункт третий
+
+</details>
 
 ## Полезные команды
 ### Запрет на выключение вм вообще
