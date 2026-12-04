@@ -5,3 +5,7 @@
 - [KMS massgrave](https://massgrave.dev/)
 - [KMS keys for windows/office](https://gist.github.com/admin1350/73a5f3293a69e5516dcfdfeedac1ce7d)
 - [mtproto local proxy](https://github.com/admin1350/tg-ws-proxy)
+
+## Ссылки на скачивание с данного репозитория
+
+- [Iperf3-gui-windows-zip](https://github.com/admin1350/prog/raw/refs/heads/main/iPerf-GUI-Install.exe)
