@@ -37,11 +37,4 @@ sudo systemctl unmask poweroff.target halt.target
 </details>
 
 
-<details>
-  <summary>Нажмите, чтобы раскрыть список</summary>
 
-  - Пункт первый
-  - Пункт второй
-  - Пункт третий
-
-</details>
