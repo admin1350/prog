@@ -6,8 +6,7 @@
 - [KMS keys for windows/office](https://gist.github.com/admin1350/73a5f3293a69e5516dcfdfeedac1ce7d)
 - [mtproto local proxy](https://github.com/admin1350/tg-ws-proxy)
 - [Iperf3-windows](https://github.com/ar51an/iperf3-win-builds)
-- [Rustdesk](https://github.com/rustdesk/rustdesk/releases/tag/1.5.3)
-
+- [Rustdesk](https://github.com/rustdesk/rustdesk/releases)
 ## Ссылки на скачивание с данного репозитория
 
 - [Iperf3-gui-windows-zip](https://github.com/admin1350/prog/raw/refs/heads/main/iPerf-GUI-Install.exe)
