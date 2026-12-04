@@ -10,3 +10,14 @@
 ## Ссылки на скачивание с данного репозитория
 
 - [Iperf3-gui-windows-zip](https://github.com/admin1350/prog/raw/refs/heads/main/iPerf-GUI-Install.exe)
+
+
+## Полезные команды
+### Запрет на выключение вм вообще
+```bash
+sudo systemctl mask poweroff.target halt.target
+```
+#### отключение запрета 
+```bash
+sudo systemctl unmask poweroff.target halt.target
+```
