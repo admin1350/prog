@@ -15,9 +15,7 @@
 <details>
   <summary>Репы</summary>
 
-  - [Test](https://p.admin1350.ru)
-  - Пункт второй
-  - Пункт третий
+  - [DNS-doh]([https://p.admin1350.ru](https://github.com/admin1350/dns-doh))
 
 </details>
 
